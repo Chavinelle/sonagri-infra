@@ -1,0 +1,11 @@
+nom;prenom;identifiant;role;service;site
+Salifou;Karim;k.salifou;admin;informatique;cotonou
+Dossou;Aicha;a.dossou;admin;informatique;parakou
+Ahouandjinou;Marie;m.ahouandjinou;dev;comptabilite;cotonou
+Bio;Fatou;f.bio;admin;direction;parakou
+Kponou;Serge;s.kponou;guest;magasin;bohicon
+Hounkpe;Rodrigue;r.hounkpe;dev;comptabilite;cotonou
+Agossou;Nadege;n.agossou;dev;informatique;parakou
+Zinsou;Pascal;p.zinsou;guest;magasin;cotonou
+Adjovi;Brice;b.adjovi;guest;maintenance;bohicon
+Tchibozo;Laure;l.tchibozo;dev;comptabilite;bohicon
